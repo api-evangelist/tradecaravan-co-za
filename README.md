@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Trade Caravan is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://tradecaravan.co.za/developers/docs/
+Trade Caravan provides an enterprise API delivering South African trade data, including HS code classification, duty, VAT, landed cost calculations, tariff and trade rule information, change alerts via webhooks, and early access trade statistics. The platform also offers courses, tools, and reports to help businesses integrate trade compliance into their systems.
+
+**Areas:** Company · TradeData · API · SouthAfrica · Tariff
+
+## Trade Caravan on APIs.io
+
+Everything profiled for Trade Caravan is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tradecaravan-co-za/](https://apis.io/providers/tradecaravan-co-za/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Trade Caravan Enterprise API](https://apis.io/apis/tradecaravan-co-za/trade-caravan-enterprise-api/) — Enterprise API providing South African trade data, HS code classification, duties, VAT, landed cost, tariff rules, change alerts via webhooks, and trade…
+- [Trade Caravan API](https://apis.io/apis/tradecaravan-co-za/tradecaravan-co-za-api/) — Trade Caravan API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-13); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetApiV1Response](https://apis.io/schemas/tradecaravan-co-za/tradecaravan-co-za-get-api-v1-response/)
+- [PostApiV1CustomsValueRequest](https://apis.io/schemas/tradecaravan-co-za/tradecaravan-co-za-post-api-v1-customs-value-request/)
+- [PostApiV1DutyCalculatorRequest](https://apis.io/schemas/tradecaravan-co-za/tradecaravan-co-za-post-api-v1-duty-calculator-request/)
+- [PostApiV1SaLandedCostExplainRequest](https://apis.io/schemas/tradecaravan-co-za/tradecaravan-co-za-post-api-v1-sa-landed-cost-explain-request/)
+- [PostApiV1SaLandedCostQuoteRequest](https://apis.io/schemas/tradecaravan-co-za/tradecaravan-co-za-post-api-v1-sa-landed-cost-quote-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tradecaravan Co Za Context](https://apis.io/jsonld/tradecaravan-co-za/tradecaravan-co-za-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trade Caravan API Rules](https://apis.io/rules/tradecaravan-co-za/tradecaravan-co-za-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trade Caravan Authentication](https://apis.io/security/tradecaravan-co-za/tradecaravan-co-za-authentication/)
+- [Trade Caravan Domain Security](https://apis.io/security/tradecaravan-co-za/tradecaravan-co-za-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trade Caravan Plans Pricing](https://apis.io/plans/tradecaravan-co-za/tradecaravan-co-za-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tradecaravan.co.za/developers/docs/)
+- [Documentation](https://tradecaravan.co.za/developers/docs/)
+- [Getting started](https://tradecaravan.co.za/developers/docs)
+- [Pricing](https://tradecaravan.co.za/pricing/)
+- [Terms of service](https://tradecaravan.co.za/legal/terms/)
+- [Privacy policy](https://tradecaravan.co.za/legal/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 52.5** — developing · rubric 0.27.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 53.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 63.7 |
+
+**Agent readiness 20.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tradecaravan-co-za/](https://apis.io/providers/tradecaravan-co-za/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trade Caravan: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tradecaravan-co-za/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
